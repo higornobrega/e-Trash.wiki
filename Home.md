@@ -1,0 +1,1 @@
+O Sistema e-Trash é um software de coleta e descarte de lixo eletrônico, o usuário que possui lixo eletrônico e precisa fazer o descarte de forma correta pode pesquisar por pontos de coletas próximo a ele ou se preferir pode fazer um anúncio no aplicativo informando quais os materiais que possui para que um usuário recolhedor possa fazer a coleta. 
